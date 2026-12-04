@@ -268,6 +268,19 @@
   gtag("js", new Date());
   gtag("config", "G-1XXMP8Y1B4");
 </script>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -311,6 +324,7 @@
         <div class="htile"><div class="n">許可</div><div class="l">有料職業紹介 13-ユ-316964</div></div>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="メンターと一緒に業務に取り組むインターン生" fetchpriority="high" decoding="async">
   </section>
 
 
@@ -340,6 +354,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="長期インターンの求人を作成する採用担当者" loading="lazy" decoding="async">
   </section>
 
   <!-- PRICING -->
@@ -477,6 +492,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="インターン先で成果を発表する学生" loading="lazy" decoding="async">
   </section>
 
   <!-- FAQ -->
