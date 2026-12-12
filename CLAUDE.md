@@ -66,3 +66,6 @@ infra の旧版には Genspark のバッジスクリプト、**他サイトのCl
   5. 複数リポジトリへの一括変更
 - Publicリポジトリ。push前にトークン・APIキーの混入をgrepで確認する。
 - `main` への push = **即本番公開**（GitHub Pages）。
+
+## ⚠ 2026-12-12 移転
+このLPは https://saiyo-media.agent-best.net/service/infra/ へ移した（ハチワレさん「記事サイトがトップ、下位にLP」）。このリポジトリの index.html・404.html は転送ページ（canonical＋meta refresh＋location.replace、クエリとハッシュを引き継ぐ）。LPの編集は agentbest/saiyo-media の service/infra/index.html で行う。
